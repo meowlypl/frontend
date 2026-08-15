@@ -15,6 +15,13 @@
   --color-light-overlay: #f0e3cc;
   --color-light-border: #896a36;
 }
+/* Meowly palette as RGB triplets for Tailwind color opacity support */
+:root {
+  --meowly-orange: 193 90 21; /* #c15a15 */
+  --meowly-brown: 90 48 16; /* approximate brown used in light text */
+  --meowly-cream: 253 243 231; /* #fdf3e7 */
+  --meowly-sand: 240 227 204; /* #f0e3cc */
+}
 @custom-variant dark (&:where(.dark, .dark *));
 
 @layer utilities {
