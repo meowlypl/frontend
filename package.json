@@ -12,8 +12,10 @@
   "dependencies": {
     "@simplewebauthn/browser": "^13.3.0",
     "@tailwindcss/vite": "^4.3.2",
+    "@tanstack/react-router": "^1.170.29",
     "leaflet": "^1.9.4",
     "lucide-react": "^1.27.0",
+    "prettier": "^3.9.6",
     "react": "^19.2.7",
     "react-cookie-consent": "^10.0.1",
     "react-dom": "^19.2.7",
